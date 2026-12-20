@@ -11,6 +11,7 @@ const CONFIG = {
       mode: 'manual', 
       manual: {
         projects: [
+          'nicovyv/vinculo',
           'nicovyv/TPC-Negocio',
           'benitex-dev/TPAPIs_equipo11-B',
           'nicovyv/analisis-litio',
